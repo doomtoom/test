@@ -10,7 +10,6 @@
 <offer id="00e5fe68-f737-11ee-b025-002522bfe123" available="false">
         <price>4000</price>
         <instock>444</instock>
-        </outlets>
         <vat>VAT_5</vat>
       </offer>
     </offers>
