@@ -5,15 +5,13 @@
         <price>8999</price>
         <oldprice>10000</oldprice>
         <count>9</count>
-        <vat>VAT_22</vat>
+        <vat>7</vat>
       </offer>
 <offer id="00e5fe68-f737-11ee-b025-002522bfe123" available="false">
         <price>4000</price>
-        <oldprice>100</oldprice>
-       <outlets>
-          <outlet id="1" instock="9999"/>
+        <instock>444</instock>
         </outlets>
-        <vat>22</vat>
+        <vat>VAT_5</vat>
       </offer>
     </offers>
   </shop>
