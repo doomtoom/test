@@ -1,16 +1,16 @@
-<yml_catalog  date="2026-09-17 14:44">
+<yml_catalog  date="2026-12-23 17:08">
   <shop>
     <offers>
-     <offer id="00e5fe5e-f737-11ee-b025-002522bfe123">
+     <offer id="130822821552">
         <price>8999</price>
         <oldprice>10000</oldprice>
         <count>9</count>
-        <vat>5</vat>
+        <vat>0</vat>
       </offer>
-<offer id="00e5fe68-f737-11ee-b025-002522bfe123" available="false">
+<offer id="149273238411" available="false">
         <price>4000</price>
         <instock>444</instock>
-        <vat>VAT_7</vat>
+        <vat>10</vat>
       </offer>
     </offers>
   </shop>
