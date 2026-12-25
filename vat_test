@@ -1,13 +1,13 @@
-<yml_catalog  date="2026-12-23 17:08">
+<yml_catalog  date="2026-12-25 16:23">
   <shop>
     <offers>
-     <offer id="130822821552">
+     <offer id="51207">
         <price>8999</price>
         <oldprice>10000</oldprice>
         <count>9</count>
         <vat>0</vat>
       </offer>
-<offer id="149273238411" available="false">
+<offer id="51208" available="false">
         <price>4000</price>
         <instock>444</instock>
         <vat>10</vat>
